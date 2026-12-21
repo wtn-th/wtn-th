@@ -3,7 +3,7 @@
 **บัณฑิตวิศวกรรมคอมพิวเตอร์ RMUTR และนักพัฒนาซอฟต์แวร์**
 สนใจ Web Development, AI / LLM และ Mobile / IoT ชอบสร้างเครื่องมือที่ช่วยให้การเรียนรู้และการทำงานสะดวกขึ้น
 
-- 🔭 **กำลังพัฒนา:** RAG Chatbot และ Web Application
+
 - 🌱 **กำลังเรียนรู้:** Full-Stack Development, Cloud & Docker
 - 💬 **คุยกันได้เรื่อง:** Laravel, Python, JavaScript, Android, LLM
 
